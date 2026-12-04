@@ -1,0 +1,6 @@
+{
+  "name": "NusaHR",
+  "description": "Sistem HRM Terpadu untuk Manajemen Backoffice dan Mobile PWA Karyawan (ESS)",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
